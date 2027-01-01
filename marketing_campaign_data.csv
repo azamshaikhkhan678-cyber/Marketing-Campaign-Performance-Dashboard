@@ -1,0 +1,201 @@
+Campaign_ID,Campaign_Name,Channel,Start_Date,End_Date,Impressions,Clicks,Conversions,Spend_INR,Revenue_INR,Leads_Generated,Region,Campaign_Type
+C001,Summer Sale 001,Google Ads,2026-01-01,2026-01-30,7621,881,54,6001,7780,54,North,Awareness
+C002,Festive Offer 002,Google Ads,2026-02-01,2026-02-28,8193,831,66,5593,12730,66,South,Lead Generation
+C003,New User Promo 003,Google Ads,2026-03-01,2026-03-30,5272,1185,70,7049,11619,70,East,Conversion
+C004,Brand Awareness 004,Google Ads,2026-04-01,2026-04-30,6923,1094,80,5185,11114,80,West,Retargeting
+C005,Weekend Deals 005,Google Ads,2026-05-01,2026-05-30,4827,1246,90,5418,7477,90,North,Awareness
+C006,Summer Sale 006,Google Ads,2026-06-01,2026-06-30,7812,1063,74,5127,8992,74,South,Lead Generation
+C007,Festive Offer 007,Google Ads,2026-01-01,2026-01-30,5272,1053,84,4719,9699,84,East,Conversion
+C008,New User Promo 008,Google Ads,2026-02-01,2026-02-28,7494,1063,66,6933,7578,66,West,Retargeting
+C009,Brand Awareness 009,Google Ads,2026-03-01,2026-03-30,6542,1286,56,6700,10306,56,North,Awareness
+C010,Weekend Deals 010,Google Ads,2026-04-01,2026-04-30,6288,790,57,6700,13134,57,South,Lead Generation
+C011,Summer Sale 011,Google Ads,2026-05-01,2026-05-30,5272,871,60,6059,12528,60,East,Conversion
+C012,Festive Offer 012,Google Ads,2026-06-01,2026-06-30,6224,1134,55,6525,10104,55,West,Retargeting
+C013,New User Promo 013,Google Ads,2026-01-01,2026-01-30,6161,901,78,5068,11114,78,North,Awareness
+C014,Brand Awareness 014,Google Ads,2026-02-01,2026-02-28,5907,1296,53,4486,10912,53,South,Lead Generation
+C015,Weekend Deals 015,Google Ads,2026-03-01,2026-03-30,7748,932,89,7457,7982,89,East,Conversion
+C016,Summer Sale 016,Google Ads,2026-04-01,2026-04-30,6161,912,58,4136,11417,58,West,Retargeting
+C017,Festive Offer 017,Google Ads,2026-05-01,2026-05-30,6923,810,51,4952,12225,51,North,Awareness
+C018,New User Promo 018,Google Ads,2026-06-01,2026-06-30,4636,922,85,5476,9699,85,South,Lead Generation
+C019,Brand Awareness 019,Google Ads,2026-01-01,2026-01-30,5208,770,72,7107,12326,72,East,Conversion
+C020,Weekend Deals 020,Google Ads,2026-02-01,2026-02-28,4891,1296,62,6816,10306,62,West,Retargeting
+C021,Summer Sale 021,Google Ads,2026-03-01,2026-03-30,5399,1074,84,5593,12932,84,North,Awareness
+C022,Festive Offer 022,Google Ads,2026-04-01,2026-04-30,4446,1084,87,5010,9194,87,South,Lead Generation
+C023,New User Promo 023,Google Ads,2026-05-01,2026-05-30,5462,1215,89,7282,7174,89,East,Conversion
+C024,Brand Awareness 024,Google Ads,2026-06-01,2026-06-30,4636,881,62,5942,9800,62,West,Retargeting
+C025,Weekend Deals 025,Google Ads,2026-01-01,2026-01-30,8002,922,84,7049,9396,84,North,Awareness
+C026,Summer Sale 026,Google Ads,2026-02-01,2026-02-28,5462,709,61,5243,10710,61,South,Lead Generation
+C027,Festive Offer 027,Google Ads,2026-03-01,2026-03-30,7939,739,50,6407,7375,50,East,Conversion
+C028,New User Promo 028,Google Ads,2026-04-01,2026-04-30,7304,1194,55,7223,12830,55,West,Retargeting
+C029,Brand Awareness 029,Google Ads,2026-05-01,2026-05-30,5907,931,88,6582,11921,88,North,Awareness
+C030,Weekend Deals 030,Google Ads,2026-06-01,2026-06-30,7812,718,66,7572,11820,66,South,Lead Generation
+C031,Summer Sale 031,Google Ads,2026-01-01,2026-01-30,6161,1002,51,6757,9294,51,East,Conversion
+C032,Festive Offer 032,Google Ads,2026-02-01,2026-02-28,5970,1184,78,5533,7375,78,West,Retargeting
+C033,New User Promo 033,Google Ads,2026-03-01,2026-03-30,7304,880,81,4543,10103,81,North,Awareness
+C034,Brand Awareness 034,Google Ads,2026-04-01,2026-04-30,4573,1012,61,6116,9395,61,South,Lead Generation
+C035,Weekend Deals 035,Google Ads,2026-05-01,2026-05-30,6605,1113,84,4252,10810,84,East,Conversion
+C036,Summer Sale 036,Google Ads,2026-06-01,2026-06-30,6669,739,59,4543,12022,59,West,Retargeting
+C037,Festive Offer 037,Google Ads,2026-01-01,2026-01-30,6542,1174,77,7106,7072,77,North,Awareness
+C038,New User Promo 038,Google Ads,2026-02-01,2026-02-28,8256,830,65,6990,12628,65,South,Lead Generation
+C039,Brand Awareness 039,Google Ads,2026-03-01,2026-03-30,7558,900,68,7339,9597,68,East,Conversion
+C040,Weekend Deals 040,Google Ads,2026-04-01,2026-04-30,4446,870,50,4776,8587,50,West,Retargeting
+C041,Summer Sale 041,Google Ads,2026-05-01,2026-05-30,4509,749,71,4601,7779,71,North,Awareness
+C042,Festive Offer 042,Google Ads,2026-06-01,2026-06-30,6986,1184,51,7339,10608,51,South,Lead Generation
+C043,New User Promo 043,Google Ads,2026-01-01,2026-01-30,6605,1164,71,6699,8385,71,East,Conversion
+C044,Brand Awareness 044,Google Ads,2026-02-01,2026-02-28,7494,1295,75,6058,8587,75,West,Retargeting
+C045,Weekend Deals 045,Google Ads,2026-03-01,2026-03-30,5716,1022,58,6116,10406,58,North,Awareness
+C046,Summer Sale 046,Google Ads,2026-04-01,2026-04-30,7240,718,57,7048,9395,57,South,Lead Generation
+C047,Festive Offer 047,Google Ads,2026-05-01,2026-05-30,6796,1103,71,6582,7375,71,East,Conversion
+C048,New User Promo 048,Google Ads,2026-06-01,2026-06-30,5716,1073,59,4834,8789,59,West,Retargeting
+C049,Brand Awareness 049,Google Ads,2026-01-01,2026-01-30,7685,1042,72,5300,7476,72,North,Awareness
+C050,Weekend Deals 050,Google Ads,2026-02-01,2026-02-28,7621,1143,55,6058,12123,55,South,Lead Generation
+C051,Summer Sale 051,Facebook,2026-01-01,2026-01-30,7113,693,40,5834,7596,40,North,Awareness
+C052,Festive Offer 052,Facebook,2026-02-01,2026-02-28,8002,848,61,4243,8091,61,South,Lead Generation
+C053,New User Promo 053,Facebook,2026-03-01,2026-03-30,5145,646,64,3520,8834,64,East,Conversion
+C054,Brand Awareness 054,Facebook,2026-04-01,2026-04-30,7621,926,69,5593,6192,69,West,Retargeting
+C055,Weekend Deals 055,Facebook,2026-05-01,2026-05-30,5843,592,49,6075,8504,49,North,Awareness
+C056,Summer Sale 056,Facebook,2026-06-01,2026-06-30,6796,926,50,4870,6275,50,South,Lead Generation
+C057,Festive Offer 057,Facebook,2026-01-01,2026-01-30,6859,996,50,5159,8504,50,East,Conversion
+C058,New User Promo 058,Facebook,2026-02-01,2026-02-28,7113,950,43,4581,5780,43,West,Retargeting
+C059,Brand Awareness 059,Facebook,2026-03-01,2026-03-30,5716,957,51,5882,6770,51,North,Awareness
+C060,Weekend Deals 060,Facebook,2026-04-01,2026-04-30,6859,553,44,4870,10733,44,South,Lead Generation
+C061,Summer Sale 061,Facebook,2026-05-01,2026-05-30,5399,771,58,4050,8752,58,East,Conversion
+C062,Festive Offer 062,Facebook,2026-06-01,2026-06-30,7748,810,68,5063,10486,68,West,Retargeting
+C063,New User Promo 063,Facebook,2026-01-01,2026-01-30,5526,950,47,4629,9495,47,North,Awareness
+C064,Brand Awareness 064,Facebook,2026-02-01,2026-02-28,6732,918,72,4966,8669,72,South,Lead Generation
+C065,Weekend Deals 065,Facebook,2026-03-01,2026-03-30,6224,1004,56,5304,9743,56,East,Conversion
+C066,Summer Sale 066,Facebook,2026-04-01,2026-04-30,8193,654,68,4725,6688,68,West,Retargeting
+C067,Festive Offer 067,Facebook,2026-05-01,2026-05-30,6224,973,49,3568,8091,49,North,Awareness
+C068,New User Promo 068,Facebook,2026-06-01,2026-06-30,4891,864,55,4774,8174,55,South,Lead Generation
+C069,Brand Awareness 069,Facebook,2026-01-01,2026-01-30,4954,553,43,5690,8091,43,East,Conversion
+C070,Weekend Deals 070,Facebook,2026-02-01,2026-02-28,4509,965,48,4002,10238,48,West,Retargeting
+C071,Summer Sale 071,Facebook,2026-03-01,2026-03-30,8066,740,47,4050,8422,47,North,Awareness
+C072,Festive Offer 072,Facebook,2026-04-01,2026-04-30,4954,934,41,4822,6440,41,South,Lead Generation
+C073,New User Promo 073,Facebook,2026-05-01,2026-05-30,6288,599,63,4340,8587,63,East,Conversion
+C074,Brand Awareness 074,Facebook,2026-06-01,2026-06-30,6478,755,53,5882,8669,53,West,Retargeting
+C075,Weekend Deals 075,Facebook,2026-01-01,2026-01-30,5018,567,49,3954,8255,49,North,Awareness
+C076,Summer Sale 076,Facebook,2026-02-01,2026-02-28,7304,910,62,4484,8090,62,South,Lead Generation
+C077,Festive Offer 077,Facebook,2026-03-01,2026-03-30,6224,809,45,5206,5779,45,East,Conversion
+C078,New User Promo 078,Facebook,2026-04-01,2026-04-30,8129,567,55,3423,7265,55,West,Retargeting
+C079,Brand Awareness 079,Facebook,2026-05-01,2026-05-30,6796,637,51,5640,7100,51,North,Awareness
+C080,Weekend Deals 080,Facebook,2026-06-01,2026-06-30,4446,809,43,5110,6687,43,South,Lead Generation
+C081,Summer Sale 081,Facebook,2026-01-01,2026-01-30,8002,669,45,5110,5779,45,East,Conversion
+C082,Festive Offer 082,Facebook,2026-02-01,2026-02-28,4446,676,56,4965,10072,56,West,Retargeting
+C083,New User Promo 083,Facebook,2026-03-01,2026-03-30,5145,715,66,4676,10485,66,North,Awareness
+C084,Brand Awareness 084,Facebook,2026-04-01,2026-04-30,5970,715,58,3519,8173,58,South,Lead Generation
+C085,Weekend Deals 085,Facebook,2026-05-01,2026-05-30,5970,1011,43,6122,7512,43,East,Conversion
+C086,Summer Sale 086,Facebook,2026-06-01,2026-06-30,7113,809,66,5930,9742,66,West,Retargeting
+C087,Festive Offer 087,Facebook,2026-01-01,2026-01-30,7240,832,48,4387,7512,48,North,Awareness
+C088,New User Promo 088,Facebook,2026-02-01,2026-02-28,6034,949,41,5158,6852,41,South,Lead Generation
+C089,Brand Awareness 089,Facebook,2026-03-01,2026-03-30,4827,746,53,3856,6026,53,East,Conversion
+C090,Weekend Deals 090,Facebook,2026-04-01,2026-04-30,5526,739,54,6219,7182,54,West,Retargeting
+C091,Summer Sale 091,Facebook,2026-05-01,2026-05-30,5207,995,56,5062,6274,56,North,Awareness
+C092,Festive Offer 092,Facebook,2026-06-01,2026-06-30,5207,544,70,4049,8503,70,South,Lead Generation
+C093,New User Promo 093,Facebook,2026-01-01,2026-01-30,5017,801,51,5255,9246,51,East,Conversion
+C094,Brand Awareness 094,Facebook,2026-02-01,2026-02-28,7303,917,65,4339,9411,65,West,Retargeting
+C095,Weekend Deals 095,Facebook,2026-03-01,2026-03-30,4508,707,56,4483,5779,56,North,Awareness
+C096,Summer Sale 096,Facebook,2026-04-01,2026-04-30,6858,583,59,3905,5861,59,South,Lead Generation
+C097,Festive Offer 097,Facebook,2026-05-01,2026-05-30,8255,917,65,5689,6357,65,East,Conversion
+C098,New User Promo 098,Facebook,2026-06-01,2026-06-30,8255,910,70,4001,8255,70,West,Retargeting
+C099,Brand Awareness 099,Facebook,2026-01-01,2026-01-30,6287,956,43,4290,9494,43,North,Awareness
+C100,Weekend Deals 100,Facebook,2026-02-01,2026-02-28,5715,933,61,4676,10485,61,South,Lead Generation
+C101,Summer Sale 101,Email,2026-01-01,2026-01-30,5017,574,25,2851,4539,25,North,Awareness
+C102,Festive Offer 102,Email,2026-02-01,2026-02-28,6350,331,28,2146,4183,28,South,Lead Generation
+C103,New User Promo 103,Email,2026-03-01,2026-03-30,5334,393,36,2173,3782,36,East,Conversion
+C104,Brand Awareness 104,Email,2026-04-01,2026-04-30,6160,419,31,2906,3560,31,West,Retargeting
+C105,Weekend Deals 105,Email,2026-05-01,2026-05-30,7239,565,37,2824,3293,37,North,Awareness
+C106,Summer Sale 106,Email,2026-06-01,2026-06-30,5906,490,24,3503,5740,24,South,Lead Generation
+C107,Festive Offer 107,Email,2026-01-01,2026-01-30,5461,366,40,2444,3916,40,East,Conversion
+C108,New User Promo 108,Email,2026-02-01,2026-02-28,7303,556,33,2743,3293,33,West,Retargeting
+C109,Brand Awareness 109,Email,2026-03-01,2026-03-30,7366,397,31,3286,3916,31,North,Awareness
+C110,Weekend Deals 110,Email,2026-04-01,2026-04-30,8065,309,36,3395,4049,36,South,Lead Generation
+C111,Summer Sale 111,Email,2026-05-01,2026-05-30,6223,318,30,3422,5696,30,East,Conversion
+C112,Festive Offer 112,Email,2026-06-01,2026-06-30,6350,552,38,2390,5251,38,West,Retargeting
+C113,New User Promo 113,Email,2026-01-01,2026-01-30,4762,468,34,3503,4405,34,North,Awareness
+C114,Brand Awareness 114,Email,2026-02-01,2026-02-28,5144,472,23,2607,4005,23,South,Lead Generation
+C115,Weekend Deals 115,Email,2026-03-01,2026-03-30,4826,322,24,2010,3515,24,East,Conversion
+C116,Summer Sale 116,Email,2026-04-01,2026-04-30,5398,406,26,2960,3515,26,West,Retargeting
+C117,Festive Offer 117,Email,2026-05-01,2026-05-30,6414,499,39,2308,5206,39,North,Awareness
+C118,New User Promo 118,Email,2026-06-01,2026-06-30,5398,490,30,2173,3871,30,South,Lead Generation
+C119,Brand Awareness 119,Email,2026-01-01,2026-01-30,5652,446,37,3449,3960,37,East,Conversion
+C120,Weekend Deals 120,Email,2026-02-01,2026-02-28,4826,419,29,3123,4183,29,West,Retargeting
+C121,Summer Sale 121,Email,2026-03-01,2026-03-30,5461,428,26,2146,5562,26,North,Awareness
+C122,Festive Offer 122,Email,2026-04-01,2026-04-30,6541,481,35,3232,4005,35,South,Lead Generation
+C123,New User Promo 123,Email,2026-05-01,2026-05-30,7366,380,29,2308,5696,29,East,Conversion
+C124,Brand Awareness 124,Email,2026-06-01,2026-06-30,6795,503,29,2634,4717,29,West,Retargeting
+C125,Weekend Deals 125,Email,2026-01-01,2026-01-30,5461,392,31,2851,4539,31,North,Awareness
+C126,Summer Sale 126,Email,2026-02-01,2026-02-28,5715,432,28,2444,4894,28,South,Lead Generation
+C127,Festive Offer 127,Email,2026-03-01,2026-03-30,6223,559,38,2823,3514,38,East,Conversion
+C128,New User Promo 128,Email,2026-04-01,2026-04-30,5461,524,38,3203,4315,38,West,Retargeting
+C129,Brand Awareness 129,Email,2026-05-01,2026-05-30,6477,573,34,2660,3381,34,North,Awareness
+C130,Weekend Deals 130,Email,2026-06-01,2026-06-30,6033,352,36,3203,5784,36,South,Lead Generation
+C131,Summer Sale 131,Email,2026-01-01,2026-01-30,4445,520,25,2769,5428,25,East,Conversion
+C132,Festive Offer 132,Email,2026-02-01,2026-02-28,6223,423,27,3285,5250,27,West,Retargeting
+C133,New User Promo 133,Email,2026-03-01,2026-03-30,7684,365,39,2117,5606,39,North,Awareness
+C134,Brand Awareness 134,Email,2026-04-01,2026-04-30,8065,361,28,2389,4938,28,South,Lead Generation
+C135,Weekend Deals 135,Email,2026-05-01,2026-05-30,5525,365,39,3529,4894,39,East,Conversion
+C136,Summer Sale 136,Email,2026-06-01,2026-06-30,7430,546,25,2307,5294,25,West,Retargeting
+C137,Festive Offer 137,Email,2026-01-01,2026-01-30,5080,409,37,2742,5650,37,North,Awareness
+C138,New User Promo 138,Email,2026-02-01,2026-02-28,6477,515,24,2335,5339,24,South,Lead Generation
+C139,Brand Awareness 139,Email,2026-03-01,2026-03-30,5271,555,30,2769,3826,30,East,Conversion
+C140,Weekend Deals 140,Email,2026-04-01,2026-04-30,5271,506,21,2226,3781,21,West,Retargeting
+C141,Summer Sale 141,Email,2026-05-01,2026-05-30,4826,573,30,2525,3692,30,North,Awareness
+C142,Festive Offer 142,Email,2026-06-01,2026-06-30,4572,361,23,1900,3692,23,South,Lead Generation
+C143,New User Promo 143,Email,2026-01-01,2026-01-30,5842,370,29,2986,4627,29,East,Conversion
+C144,Brand Awareness 144,Email,2026-02-01,2026-02-28,4890,520,37,2090,5561,37,West,Retargeting
+C145,Weekend Deals 145,Email,2026-03-01,2026-03-30,7303,484,33,2470,4137,33,North,Awareness
+C146,Summer Sale 146,Email,2026-04-01,2026-04-30,4572,542,30,2742,5472,30,South,Lead Generation
+C147,Festive Offer 147,Email,2026-05-01,2026-05-30,5207,414,23,2009,5161,23,East,Conversion
+C148,New User Promo 148,Email,2026-06-01,2026-06-30,5842,326,24,2633,4315,24,West,Retargeting
+C149,Brand Awareness 149,Email,2026-01-01,2026-01-30,7557,436,30,2036,4182,30,North,Awareness
+C150,Weekend Deals 150,Email,2026-02-01,2026-02-28,5715,493,21,3421,3870,21,South,Lead Generation
+C151,Summer Sale 151,Influencer,2026-01-01,2026-01-30,5334,298,15,1324,2599,15,North,Awareness
+C152,Festive Offer 152,Influencer,2026-02-01,2026-02-28,5271,190,19,1539,1937,19,South,Lead Generation
+C153,New User Promo 153,Influencer,2026-03-01,2026-03-30,6477,195,12,1201,1835,12,East,Conversion
+C154,Brand Awareness 154,Influencer,2026-04-01,2026-04-30,5144,250,21,1262,2370,21,West,Retargeting
+C155,Weekend Deals 155,Influencer,2026-05-01,2026-05-30,5080,210,14,1231,2370,14,North,Awareness
+C156,Summer Sale 156,Influencer,2026-06-01,2026-06-30,7874,223,21,1324,2548,21,South,Lead Generation
+C157,Festive Offer 157,Influencer,2026-01-01,2026-01-30,8192,300,22,1216,2497,22,East,Conversion
+C158,New User Promo 158,Influencer,2026-02-01,2026-02-28,6731,278,22,1108,2319,22,West,Retargeting
+C159,Brand Awareness 159,Influencer,2026-03-01,2026-03-30,6858,223,18,1908,3083,18,North,Awareness
+C160,Weekend Deals 160,Influencer,2026-04-01,2026-04-30,6922,223,19,1185,3007,19,South,Lead Generation
+C161,Summer Sale 161,Influencer,2026-05-01,2026-05-30,4445,270,14,1354,2574,14,East,Conversion
+C162,Festive Offer 162,Influencer,2026-06-01,2026-06-30,6414,228,21,1508,2370,21,West,Retargeting
+C163,New User Promo 163,Influencer,2026-01-01,2026-01-30,8192,263,15,1124,2141,15,North,Awareness
+C164,Brand Awareness 164,Influencer,2026-02-01,2026-02-28,7874,178,20,1154,1784,20,South,Lead Generation
+C165,Weekend Deals 165,Influencer,2026-03-01,2026-03-30,4572,243,16,1954,2752,16,East,Conversion
+C166,Summer Sale 166,Influencer,2026-04-01,2026-04-30,7303,188,20,1354,3083,20,West,Retargeting
+C167,Festive Offer 167,Influencer,2026-05-01,2026-05-30,7493,235,13,1908,3058,13,North,Awareness
+C168,New User Promo 168,Influencer,2026-06-01,2026-06-30,7747,175,13,1677,1962,13,South,Lead Generation
+C169,Brand Awareness 169,Influencer,2026-01-01,2026-01-30,7049,275,21,1708,2345,21,East,Conversion
+C170,Weekend Deals 170,Influencer,2026-02-01,2026-02-28,6287,248,20,1324,2625,20,West,Retargeting
+C171,Summer Sale 171,Influencer,2026-03-01,2026-03-30,6096,190,16,1601,3058,16,North,Awareness
+C172,Festive Offer 172,Influencer,2026-04-01,2026-04-30,6096,315,20,1370,2013,20,South,Lead Generation
+C173,New User Promo 173,Influencer,2026-05-01,2026-05-30,5779,225,13,1708,3160,13,East,Conversion
+C174,Brand Awareness 174,Influencer,2026-06-01,2026-06-30,6541,260,17,1447,2396,17,West,Retargeting
+C175,Weekend Deals 175,Influencer,2026-01-01,2026-01-30,6604,295,17,1585,1962,17,North,Awareness
+C176,Summer Sale 176,Influencer,2026-02-01,2026-02-28,6287,225,16,1323,2778,16,South,Lead Generation
+C177,Festive Offer 177,Influencer,2026-03-01,2026-03-30,6795,293,16,1861,2675,16,East,Conversion
+C178,New User Promo 178,Influencer,2026-04-01,2026-04-30,8001,248,20,1630,1910,20,West,Retargeting
+C179,Brand Awareness 179,Influencer,2026-05-01,2026-05-30,7811,323,19,1107,1834,19,North,Awareness
+C180,Weekend Deals 180,Influencer,2026-06-01,2026-06-30,4635,298,18,1830,2930,18,South,Lead Generation
+C181,Summer Sale 181,Influencer,2026-01-01,2026-01-30,4508,183,14,1707,2420,14,East,Conversion
+C182,Festive Offer 182,Influencer,2026-02-01,2026-02-28,4762,313,17,1092,3312,17,West,Retargeting
+C183,New User Promo 183,Influencer,2026-03-01,2026-03-30,4699,253,14,1769,1961,14,North,Awareness
+C184,Brand Awareness 184,Influencer,2026-04-01,2026-04-30,6922,187,17,1600,2879,17,South,Lead Generation
+C185,Weekend Deals 185,Influencer,2026-05-01,2026-05-30,5080,259,16,1353,2981,16,East,Conversion
+C186,Summer Sale 186,Influencer,2026-06-01,2026-06-30,5588,277,19,1600,2522,19,West,Retargeting
+C187,Festive Offer 187,Influencer,2026-01-01,2026-01-30,7493,247,15,1676,2012,15,North,Awareness
+C188,New User Promo 188,Influencer,2026-02-01,2026-02-28,6795,222,17,1969,2828,17,South,Lead Generation
+C189,Brand Awareness 189,Influencer,2026-03-01,2026-03-30,7684,269,12,1138,2089,12,East,Conversion
+C190,Weekend Deals 190,Influencer,2026-04-01,2026-04-30,5969,322,19,1769,2675,19,West,Retargeting
+C191,Summer Sale 191,Influencer,2026-05-01,2026-05-30,7049,192,19,1123,3082,19,North,Awareness
+C192,Festive Offer 192,Influencer,2026-06-01,2026-06-30,4572,289,13,1338,2496,13,South,Lead Generation
+C193,New User Promo 193,Influencer,2026-01-01,2026-01-30,5017,312,20,1353,1859,20,East,Conversion
+C194,Brand Awareness 194,Influencer,2026-02-01,2026-02-28,7747,267,15,1676,2879,15,West,Retargeting
+C195,Weekend Deals 195,Influencer,2026-03-01,2026-03-30,5588,307,20,1415,3210,20,North,Awareness
+C196,Summer Sale 196,Influencer,2026-04-01,2026-04-30,5144,279,13,1953,3133,13,South,Lead Generation
+C197,Festive Offer 197,Influencer,2026-05-01,2026-05-30,7684,197,18,1538,2216,18,East,Conversion
+C198,New User Promo 198,Influencer,2026-06-01,2026-06-30,5779,294,14,2000,1809,14,West,Retargeting
+C199,Brand Awareness 199,Influencer,2026-01-01,2026-01-30,7811,184,16,1276,2726,16,North,Awareness
+C200,Weekend Deals 200,Influencer,2026-02-01,2026-02-28,7430,282,14,1830,1936,14,South,Lead Generation
